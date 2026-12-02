@@ -12,3 +12,6 @@ Open to remote, paid, part-time technical opportunities in AI engineering and au
 
 ## Featured engineering lab
 [NOVA Capacity Lab](https://github.com/rajveer002/NOVA-Capacity-Lab) - AI-assisted GPU scheduling simulator with reproducible benchmarks, invariant tests and explicit modeling limitations.
+
+## Public-interest engineering
+[AERIS-NER](https://github.com/rajveer002/AERIS-NER) - Unfinished seismic event explorer for Northeast India with USGS data, geographical filtering, provenance and tested outage handling. [Web application](https://rajveer002.github.io/AERIS-NER/).
