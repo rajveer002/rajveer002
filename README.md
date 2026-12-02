@@ -9,3 +9,6 @@ An in-development local-first AI assistant exploring local model integration, Wi
 Python, Ollama, Git, automated testing, AI infrastructure and secure automation.
 
 Open to remote, paid, part-time technical opportunities in AI engineering and automation.
+
+## Featured engineering lab
+[NOVA Capacity Lab](https://github.com/rajveer002/NOVA-Capacity-Lab) - AI-assisted GPU scheduling simulator with reproducible benchmarks, invariant tests and explicit modeling limitations.
